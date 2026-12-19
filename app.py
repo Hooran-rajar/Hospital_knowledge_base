@@ -1,6 +1,4 @@
 
-
-
 import os
 import json
 import faiss
@@ -21,10 +19,16 @@ st.set_page_config(
     layout="centered"
 )
 
-INDEX_DIR = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)),
-    "faiss_index"
-)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# Automatically locate FAISS index folder
+INDEX_DIR = None
+
+for root, dirs, files in os.walk(BASE_DIR):
+
+    if "index.faiss" in files and "chunks.json" in files:
+        INDEX_DIR = root
+        break
 
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 GROQ_MODEL = "openai/gpt-oss-120b"
@@ -38,6 +42,12 @@ TOP_K = 5
 
 @st.cache_resource
 def load_knowledge_base():
+
+    if INDEX_DIR is None:
+        raise FileNotFoundError(
+            "FAISS index not found. Please upload "
+            "index.faiss and chunks.json to your GitHub repository."
+        )
 
     index_path = os.path.join(
         INDEX_DIR, "index.faiss"
