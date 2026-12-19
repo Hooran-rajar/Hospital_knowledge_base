@@ -1,0 +1,8 @@
+
+%%writefile /content/requirements.txt
+
+streamlit
+groq
+faiss-cpu
+sentence-transformers
+numpy
