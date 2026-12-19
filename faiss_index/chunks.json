@@ -1,0 +1,314 @@
+[
+  {
+    "text": "Department: Admissions Access Level: Internal Document: Patient Admission Guidelines 1. Scheduled admissions require physician orders and valid identification. 2. Bed allocation is prioritized by clinical urgency and acuity. 3. Insurance pre-authorization and panel verification are completed prior to ward transfer. 4. Discharge planning starts at admission with estimated length of stay.",
+    "metadata": {
+      "source": "patient_admission_guidelines.pdf",
+      "file_path": "admissions/patient_admission_guidelines.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "admissions",
+      "department": "Admissions Access Level: Internal Document: Patient Admission Guidelines 1. Scheduled admissions require physician orders and valid identification. 2. Bed allocation is prioritized by clinical urgency and acuity. 3. Insurance pre-authorization and panel verification are completed prior to ward transfer. 4. Discharge planning starts at admission with estimated length of stay.",
+      "source_file": "patient_admission_guidelines.pdf"
+    }
+  },
+  {
+    "text": "Department: Admissions Access Level: Internal Document: Patient Admission Guidelines 1. Scheduled admissions require physician orders and valid identification. 2. Bed allocation is prioritized by clinical urgency and acuity. 3. Insurance pre-authorization and panel verification are completed prior to ward transfer. 4. Discharge planning starts at admission with estimated length of stay.",
+    "metadata": {
+      "source": "patient_admission_guidelines.txt",
+      "file_path": "admissions/patient_admission_guidelines.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "admissions",
+      "department": "Admissions Access Level: Internal Document: Patient Admission Guidelines 1. Scheduled admissions require physician orders and valid identification. 2. Bed allocation is prioritized by clinical urgency and acuity. 3. Insurance pre-authorization and panel verification are completed prior to ward transfer. 4. Discharge planning starts at admission with estimated length of stay.",
+      "source_file": "patient_admission_guidelines.txt"
+    }
+  },
+  {
+    "text": "Department: Admissions Access Level: Internal Document: Patient Registration SOP 1. Record full legal name, date of birth, CNIC/ID, emergency contact, and known allergies. 2. Issue a unique MRN (Medical Record Number) and verify patient ID wristband. 3. Confirm consent forms and preferred communication language.",
+    "metadata": {
+      "source": "patient_registration.pdf",
+      "file_path": "admissions/patient_registration.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "admissions",
+      "department": "Admissions Access Level: Internal Document: Patient Registration SOP 1. Record full legal name, date of birth, CNIC/ID, emergency contact, and known allergies. 2. Issue a unique MRN (Medical Record Number) and verify patient ID wristband. 3. Confirm consent forms and preferred communication language.",
+      "source_file": "patient_registration.pdf"
+    }
+  },
+  {
+    "text": "Department: Admissions Access Level: Internal Document: Patient Registration SOP 1. Record full legal name, date of birth, CNIC/ID, emergency contact, and known allergies. 2. Issue a unique MRN (Medical Record Number) and verify patient ID wristband. 3. Confirm consent forms and preferred communication language.",
+    "metadata": {
+      "source": "patient_registration.txt",
+      "file_path": "admissions/patient_registration.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "admissions",
+      "department": "Admissions Access Level: Internal Document: Patient Registration SOP 1. Record full legal name, date of birth, CNIC/ID, emergency contact, and known allergies. 2. Issue a unique MRN (Medical Record Number) and verify patient ID wristband. 3. Confirm consent forms and preferred communication language.",
+      "source_file": "patient_registration.txt"
+    }
+  },
+  {
+    "text": "Department: Finance / Billing Access Level: Confidential Document: Billing Information & Claims Policy 1. Itemized invoices are generated at discharge and reviewed for accuracy. 2. Panel insurance claims require a signed discharge summary and pre-auth code. 3. Financial counseling and installment options are handled by authorized billing staff.",
+    "metadata": {
+      "source": "billing_information.pdf",
+      "file_path": "departments/billing_information.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "departments",
+      "department": "Finance / Billing Access Level: Confidential Document: Billing Information & Claims Policy 1. Itemized invoices are generated at discharge and reviewed for accuracy. 2. Panel insurance claims require a signed discharge summary and pre-auth code. 3. Financial counseling and installment options are handled by authorized billing staff.",
+      "source_file": "billing_information.pdf"
+    }
+  },
+  {
+    "text": "Department: Finance / Billing Access Level: Confidential Document: Billing Information & Claims Policy 1. Itemized invoices are generated at discharge and reviewed for accuracy. 2. Panel insurance claims require a signed discharge summary and pre-auth code. 3. Financial counseling and installment options are handled by authorized billing staff.",
+    "metadata": {
+      "source": "billing_information.txt",
+      "file_path": "departments/billing_information.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "departments",
+      "department": "Finance / Billing Access Level: Confidential Document: Billing Information & Claims Policy 1. Itemized invoices are generated at discharge and reviewed for accuracy. 2. Panel insurance claims require a signed discharge summary and pre-auth code. 3. Financial counseling and installment options are handled by authorized billing staff.",
+      "source_file": "billing_information.txt"
+    }
+  },
+  {
+    "text": "Department: Nursing Access Level: Internal Document: Nursing Guidelines 1. Vital signs are documented every 4 hours or more frequently as clinically ordered. 2. Shift handover uses SBAR (Situation, Background, Assessment, Recommendation). 3. Fall-risk assessments are completed on admission and after any status change.",
+    "metadata": {
+      "source": "nursing_guidelines.pdf",
+      "file_path": "departments/nursing_guidelines.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "departments",
+      "department": "Nursing Access Level: Internal Document: Nursing Guidelines 1. Vital signs are documented every 4 hours or more frequently as clinically ordered. 2. Shift handover uses SBAR (Situation, Background, Assessment, Recommendation). 3. Fall-risk assessments are completed on admission and after any status change.",
+      "source_file": "nursing_guidelines.pdf"
+    }
+  },
+  {
+    "text": "Department: Nursing Access Level: Internal Document: Nursing Guidelines 1. Vital signs are documented every 4 hours or more frequently as clinically ordered. 2. Shift handover uses SBAR (Situation, Background, Assessment, Recommendation). 3. Fall-risk assessments are completed on admission and after any status change.",
+    "metadata": {
+      "source": "nursing_guidelines.txt",
+      "file_path": "departments/nursing_guidelines.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "departments",
+      "department": "Nursing Access Level: Internal Document: Nursing Guidelines 1. Vital signs are documented every 4 hours or more frequently as clinically ordered. 2. Shift handover uses SBAR (Situation, Background, Assessment, Recommendation). 3. Fall-risk assessments are completed on admission and after any status change.",
+      "source_file": "nursing_guidelines.txt"
+    }
+  },
+  {
+    "text": "Department: Pharmacy Access Level: Internal Document: Pharmacy Guidelines 1. High-alert medications require dual pharmacist verification before dispensing. 2. Check allergy flags, drug-drug interactions, and renal dosing prior to release. 3. Controlled substances are logged in a tamper-evident register with audit counts.",
+    "metadata": {
+      "source": "pharmacy_guidelines.pdf",
+      "file_path": "departments/pharmacy_guidelines.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "departments",
+      "department": "Pharmacy Access Level: Internal Document: Pharmacy Guidelines 1. High-alert medications require dual pharmacist verification before dispensing. 2. Check allergy flags, drug-drug interactions, and renal dosing prior to release. 3. Controlled substances are logged in a tamper-evident register with audit counts.",
+      "source_file": "pharmacy_guidelines.pdf"
+    }
+  },
+  {
+    "text": "Department: Pharmacy Access Level: Internal Document: Pharmacy Guidelines 1. High-alert medications require dual pharmacist verification before dispensing. 2. Check allergy flags, drug-drug interactions, and renal dosing prior to release. 3. Controlled substances are logged in a tamper-evident register with audit counts.",
+    "metadata": {
+      "source": "pharmacy_guidelines.txt",
+      "file_path": "departments/pharmacy_guidelines.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "departments",
+      "department": "Pharmacy Access Level: Internal Document: Pharmacy Guidelines 1. High-alert medications require dual pharmacist verification before dispensing. 2. Check allergy flags, drug-drug interactions, and renal dosing prior to release. 3. Controlled substances are logged in a tamper-evident register with audit counts.",
+      "source_file": "pharmacy_guidelines.txt"
+    }
+  },
+  {
+    "text": "Department: Emergency Access Level: Internal Document: Emergency Care Policy 1. Life-threatening cases receive immediate stabilization before billing or paperwork. 2. Notify the on-call specialist within 10 minutes for trauma or stroke activations. 3. Escalate bed shortages immediately to the duty medical superintendent.",
+    "metadata": {
+      "source": "emergency_care.pdf",
+      "file_path": "emergency/emergency_care.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "emergency",
+      "department": "Emergency Access Level: Internal Document: Emergency Care Policy 1. Life-threatening cases receive immediate stabilization before billing or paperwork. 2. Notify the on-call specialist within 10 minutes for trauma or stroke activations. 3. Escalate bed shortages immediately to the duty medical superintendent.",
+      "source_file": "emergency_care.pdf"
+    }
+  },
+  {
+    "text": "Department: Emergency Access Level: Internal Document: Emergency Care Policy 1. Life-threatening cases receive immediate stabilization before billing or paperwork. 2. Notify the on-call specialist within 10 minutes for trauma or stroke activations. 3. Escalate bed shortages immediately to the duty medical superintendent.",
+    "metadata": {
+      "source": "emergency_care.txt",
+      "file_path": "emergency/emergency_care.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "emergency",
+      "department": "Emergency Access Level: Internal Document: Emergency Care Policy 1. Life-threatening cases receive immediate stabilization before billing or paperwork. 2. Notify the on-call specialist within 10 minutes for trauma or stroke activations. 3. Escalate bed shortages immediately to the duty medical superintendent.",
+      "source_file": "emergency_care.txt"
+    }
+  },
+  {
+    "text": "Department: Emergency Access Level: Internal Document: Emergency Procedures Manual 1. Maintain airway, breathing, and circulation (ABCs) and establish IV access. 2. Document implied/emergency consent exceptions for incapacitated patients. 3. Follow decontamination protocols before moving hazmat exposures into main bays.",
+    "metadata": {
+      "source": "emergency_procedures.pdf",
+      "file_path": "emergency/emergency_procedures.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "emergency",
+      "department": "Emergency Access Level: Internal Document: Emergency Procedures Manual 1. Maintain airway, breathing, and circulation (ABCs) and establish IV access. 2. Document implied/emergency consent exceptions for incapacitated patients. 3. Follow decontamination protocols before moving hazmat exposures into main bays.",
+      "source_file": "emergency_procedures.pdf"
+    }
+  },
+  {
+    "text": "Department: Emergency Access Level: Internal Document: Emergency Procedures Manual 1. Maintain airway, breathing, and circulation (ABCs) and establish IV access. 2. Document implied/emergency consent exceptions for incapacitated patients. 3. Follow decontamination protocols before moving hazmat exposures into main bays.",
+    "metadata": {
+      "source": "emergency_procedures.txt",
+      "file_path": "emergency/emergency_procedures.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "emergency",
+      "department": "Emergency Access Level: Internal Document: Emergency Procedures Manual 1. Maintain airway, breathing, and circulation (ABCs) and establish IV access. 2. Document implied/emergency consent exceptions for incapacitated patients. 3. Follow decontamination protocols before moving hazmat exposures into main bays.",
+      "source_file": "emergency_procedures.txt"
+    }
+  },
+  {
+    "text": "Department: Emergency Access Level: Internal Document: Emergency Triage Levels 4 Triage Levels: - Level 1 (Resuscitation): Immediate life-saving intervention. - Level 2 (Emergent): High risk; target evaluation <= 10 minutes. - Level 3 (Urgent): Stable but needs timely care <= 30 minutes. - Level 4 (Less Urgent): Standard queue evaluation.",
+    "metadata": {
+      "source": "emergency_triage.pdf",
+      "file_path": "emergency/emergency_triage.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "emergency",
+      "department": "Emergency Access Level: Internal Document: Emergency Triage Levels 4 Triage Levels: - Level 1 (Resuscitation): Immediate life-saving intervention. - Level 2 (Emergent): High risk; target evaluation <= 10 minutes. - Level 3 (Urgent): Stable but needs timely care <= 30 minutes. - Level 4 (Less Urgent): Standard queue evaluation.",
+      "source_file": "emergency_triage.pdf"
+    }
+  },
+  {
+    "text": "Department: Emergency Access Level: Internal Document: Emergency Triage Levels 4 Triage Levels: - Level 1 (Resuscitation): Immediate life-saving intervention. - Level 2 (Emergent): High risk; target evaluation <= 10 minutes. - Level 3 (Urgent): Stable but needs timely care <= 30 minutes. - Level 4 (Less Urgent): Standard queue evaluation.",
+    "metadata": {
+      "source": "emergency_triage.txt",
+      "file_path": "emergency/emergency_triage.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "emergency",
+      "department": "Emergency Access Level: Internal Document: Emergency Triage Levels 4 Triage Levels: - Level 1 (Resuscitation): Immediate life-saving intervention. - Level 2 (Emergent): High risk; target evaluation <= 10 minutes. - Level 3 (Urgent): Stable but needs timely care <= 30 minutes. - Level 4 (Less Urgent): Standard queue evaluation.",
+      "source_file": "emergency_triage.txt"
+    }
+  },
+  {
+    "text": "Department: Hospital Access Level: Public Document: Accepted Payment Methods Accepted payment methods: Cash, Debit/Credit Cards, Raast/Bank Transfer, and approved corporate or insurance p",
+    "metadata": {
+      "source": "payment_methods.pdf",
+      "file_path": "hospital/payment_methods.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "hospital",
+      "department": "Hospital Access Level: Public Document: Accepted Payment Methods Accepted payment methods: Cash, Debit/Credit Cards, Raast/Bank Transfer, and approved corporate or insurance p",
+      "source_file": "payment_methods.pdf"
+    }
+  },
+  {
+    "text": "Department: Hospital Access Level: Public Document: Accepted Payment Methods Accepted payment methods: Cash, Debit/Credit Cards, Raast/Bank Transfer, and approved corporate or insurance panels.",
+    "metadata": {
+      "source": "payment_methods.txt",
+      "file_path": "hospital/payment_methods.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "hospital",
+      "department": "Hospital Access Level: Public Document: Accepted Payment Methods Accepted payment methods: Cash, Debit/Credit Cards, Raast/Bank Transfer, and approved corporate or insurance panels.",
+      "source_file": "payment_methods.txt"
+    }
+  },
+  {
+    "text": "Department: Hospital Access Level: Public Document: Visiting Hours & General FAQ 1. General visiting hours are 4:00 PM to 7:00 PM daily. 2. Maximum 2 visitors per patient at a time in general wards. 3. Quiet hours are observed after 9:00 PM; check reception for ICU visitor passes.",
+    "metadata": {
+      "source": "visiting_hours_and_faq.pdf",
+      "file_path": "hospital/visiting_hours_and_faq.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "hospital",
+      "department": "Hospital Access Level: Public Document: Visiting Hours & General FAQ 1. General visiting hours are 4:00 PM to 7:00 PM daily. 2. Maximum 2 visitors per patient at a time in general wards. 3. Quiet hours are observed after 9:00 PM; check reception for ICU visitor passes.",
+      "source_file": "visiting_hours_and_faq.pdf"
+    }
+  },
+  {
+    "text": "Department: Hospital Access Level: Public Document: Visiting Hours & General FAQ 1. General visiting hours are 4:00 PM to 7:00 PM daily. 2. Maximum 2 visitors per patient at a time in general wards. 3. Quiet hours are observed after 9:00 PM; check reception for ICU visitor passes.",
+    "metadata": {
+      "source": "visiting_hours_and_faq.txt",
+      "file_path": "hospital/visiting_hours_and_faq.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "hospital",
+      "department": "Hospital Access Level: Public Document: Visiting Hours & General FAQ 1. General visiting hours are 4:00 PM to 7:00 PM daily. 2. Maximum 2 visitors per patient at a time in general wards. 3. Quiet hours are observed after 9:00 PM; check reception for ICU visitor passes.",
+      "source_file": "visiting_hours_and_faq.txt"
+    }
+  },
+  {
+    "text": "Department: Patient Safety Access Level: Internal Document: Infection Control SOP 1. WHO 5 Moments for Hand Hygiene are mandatory across all clinical zones. 2. Isolation signage and PPE stations must be maintained outside airborne/contact rooms. 3. Sharps and biohazard waste are sealed at point of generation.",
+    "metadata": {
+      "source": "infection_control_sop.pdf",
+      "file_path": "patient_safety/infection_control_sop.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "patient_safety",
+      "department": "Patient Safety Access Level: Internal Document: Infection Control SOP 1. WHO 5 Moments for Hand Hygiene are mandatory across all clinical zones. 2. Isolation signage and PPE stations must be maintained outside airborne/contact rooms. 3. Sharps and biohazard waste are sealed at point of generation.",
+      "source_file": "infection_control_sop.pdf"
+    }
+  },
+  {
+    "text": "Department: Patient Safety Access Level: Internal Document: Infection Control SOP 1. WHO 5 Moments for Hand Hygiene are mandatory across all clinical zones. 2. Isolation signage and PPE stations must be maintained outside airborne/contact rooms. 3. Sharps and biohazard waste are sealed at point of generation.",
+    "metadata": {
+      "source": "infection_control_sop.txt",
+      "file_path": "patient_safety/infection_control_sop.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "patient_safety",
+      "department": "Patient Safety Access Level: Internal Document: Infection Control SOP 1. WHO 5 Moments for Hand Hygiene are mandatory across all clinical zones. 2. Isolation signage and PPE stations must be maintained outside airborne/contact rooms. 3. Sharps and biohazard waste are sealed at point of generation.",
+      "source_file": "infection_control_sop.txt"
+    }
+  },
+  {
+    "text": "Department: Patient Safety Access Level: Internal Document: Medication Safety Protocol 1. Verify the 5 Rights (patient, drug, dose, route, time) before administration. 2. Report near-misses, errors, and adverse drug events within 24 hours. 3. Tall-man lettering and barcode scanning are used for look-alike/sound-alike drugs.",
+    "metadata": {
+      "source": "medication_safety_protocol.pdf",
+      "file_path": "patient_safety/medication_safety_protocol.pdf",
+      "file_type": ".pdf",
+      "page": 1,
+      "chunk_number": 1,
+      "folder": "patient_safety",
+      "department": "Patient Safety Access Level: Internal Document: Medication Safety Protocol 1. Verify the 5 Rights (patient, drug, dose, route, time) before administration. 2. Report near-misses, errors, and adverse drug events within 24 hours. 3. Tall-man lettering and barcode scanning are used for look-alike/sound-alike drugs.",
+      "source_file": "medication_safety_protocol.pdf"
+    }
+  },
+  {
+    "text": "Department: Patient Safety Access Level: Internal Document: Medication Safety Protocol 1. Verify the 5 Rights (patient, drug, dose, route, time) before administration. 2. Report near-misses, errors, and adverse drug events within 24 hours. 3. Tall-man lettering and barcode scanning are used for look-alike/sound-alike drugs.",
+    "metadata": {
+      "source": "medication_safety_protocol.txt",
+      "file_path": "patient_safety/medication_safety_protocol.txt",
+      "file_type": ".txt",
+      "page": null,
+      "chunk_number": 1,
+      "folder": "patient_safety",
+      "department": "Patient Safety Access Level: Internal Document: Medication Safety Protocol 1. Verify the 5 Rights (patient, drug, dose, route, time) before administration. 2. Report near-misses, errors, and adverse drug events within 24 hours. 3. Tall-man lettering and barcode scanning are used for look-alike/sound-alike drugs.",
+      "source_file": "medication_safety_protocol.txt"
+    }
+  }
+]
