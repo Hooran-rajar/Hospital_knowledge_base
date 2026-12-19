@@ -1,6 +1,4 @@
 
-%%writefile /content/requirements.txt
-
 streamlit
 groq
 faiss-cpu
